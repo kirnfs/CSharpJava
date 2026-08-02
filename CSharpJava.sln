@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpJava", "CSharpJava.csproj", "{8AEC070C-FEE6-40C4-AC1E-944E25095E76}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8AEC070C-FEE6-40C4-AC1E-944E25095E76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AEC070C-FEE6-40C4-AC1E-944E25095E76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AEC070C-FEE6-40C4-AC1E-944E25095E76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AEC070C-FEE6-40C4-AC1E-944E25095E76}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {90FB564F-DB7B-4674-AFBA-65D9356AA303}
+	EndGlobalSection
+EndGlobal

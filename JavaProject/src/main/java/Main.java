@@ -1,9 +1,7 @@
-package org.example;
+import org.example.JavaExample;
 
 public class Main {
-
-    public static void main(String args){
-       var obj = JavaExample.getJavaObject();
+    public static void main(String[] args) {
+        //JavaExample.getJavaObject();
     }
-
 }

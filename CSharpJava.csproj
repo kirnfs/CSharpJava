@@ -22,6 +22,8 @@
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -31,10 +33,12 @@
     <DefineConstants>TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -43,11 +47,47 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="bridge\ProxyJavaExample.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\ArrayType.cs" />
+    <Compile Include="bridge\jni\jniinterface\Delegates.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\JavaArray.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\JavaClass.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\JavaException.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\JavaObject.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\JavaOption.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\JavaPackage.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\JavaType.cs" />
+    <Compile Include="bridge\jni\jniinterface\JavaVM.cs" />
+    <Compile Include="bridge\jni\jniinterface\JavaVMInitArgs.cs" />
+    <Compile Include="bridge\jni\jniinterface\JavaVMOption.cs" />
+    <Compile Include="bridge\jni\jniproxies\JClassClass.cs" />
+    <Compile Include="bridge\jni\jniproxies\JClassLoaderClass.cs" />
+    <Compile Include="bridge\jni\jniproxies\JConstructorClass.cs" />
+    <Compile Include="bridge\jni\jniproxies\JFieldClass.cs" />
+    <Compile Include="bridge\jni\jniproxies\JMethodClass.cs" />
+    <Compile Include="bridge\jni\jniinterface\JniEnv.cs" />
+    <Compile Include="bridge\jni\jniinterface\JniInterfaceTable.cs" />
+    <Compile Include="bridge\jni\jniinterface\JniInvokeInterfaceTable.cs" />
+    <Compile Include="bridge\jni\jniinterface\JniTypes.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\JniVmWrapper.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\JniWrapper.cs" />
+    <Compile Include="bridge\jni\jniproxies\JObjectClass.cs" />
+    <Compile Include="bridge\jni\jniproxies\JThrowableClass.cs" />
+    <Compile Include="bridge\jni\jniinterface\JValue.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\JVM.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\NullType.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\ParameterInfo.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\PrimitiveType.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\PrimitiveTypeKind.cs" />
+    <Compile Include="bridge\jni\jniinterface\StructPtr.cs" />
+    <Compile Include="bridge\jni\jvmwrapper\MethodSignature.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="util\TextUtil.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

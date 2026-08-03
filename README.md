@@ -23,3 +23,6 @@ Project was tested on Windows 10
 Based on DarkNotes repo -> https://github.com/mooso/DarkNotes
 
 If you need a more powerful library, pay attention to repo -> https://github.com/jni4net/jni4net
+
+## License
+[MIT](http://opensource.org/licenses/MIT)

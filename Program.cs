@@ -1,6 +1,5 @@
 ﻿using bridge.native.jvmwrapper;
 using CSharpJava.bridge;
-using System;
 using System.Windows.Forms;
 
 namespace CSharpJava
@@ -29,6 +28,7 @@ namespace CSharpJava
             //Call Java method receiving Array Object
             var resultObject = ProxyJavaExample.getJavaObject();
 
+            JVM.CloseVM();
         }
     }
 }

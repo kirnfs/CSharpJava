@@ -4,7 +4,11 @@ Simple and Quickly Embedded in code
 
 Stack: NetFramework 4.6.2 and Java11+
 
-To view the test examples just run Program.Main()
+How to use:
+
+Put the jlibs folder with the attached JavaProject.jar file in the CSharpJava\bin\Debug
+
+To view the test examples just run Program.Main() in Debug Mode
 
 It was tested on Windows 10
 
